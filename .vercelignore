@@ -1,0 +1,7 @@
+# Vercel CLI로 배포할 때 올리지 않을 파일 (비밀 값·내 컴퓨터 전용 파일)
+.env*
+node_modules
+.next
+.vercel
+.claude
+supabase/.temp

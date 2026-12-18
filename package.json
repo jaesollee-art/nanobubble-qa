@@ -1,0 +1,35 @@
+{
+  "name": "my-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "predev": "npm run extract:docs",
+    "dev": "next dev",
+    "prebuild": "npm run extract:docs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "vitest run",
+    "extract:docs": "node scripts/extract-pdf-text.mjs",
+    "make:sample-pdf": "node scripts/make-sample-pdf.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "openai": "^7.77.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.3",
+    "supabase": "^3.7.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5",
+    "unpdf": "^3.1.0",
+    "vitest": "^4.1.12"
+  }
+}
